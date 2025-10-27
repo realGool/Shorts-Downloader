@@ -1,0 +1,9 @@
+node_modules/
+downloads/
+*.mp4
+*.webm
+*.mkv
+.DS_Store
+npm-debug.log
+*.log
+
